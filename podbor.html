@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подбор дома по параметрам — Башкирский очаг</title>
+<meta name="description" content="Ответьте на 3 вопроса и найдите идеальный загородный дом для вашего отдыха. Удобный подбор по бюджету и количеству гостей.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Башкирский<br>очаг</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html" class="active">Подбор</a></li><li><a href="banya.html">Баня</a></li><li><a href="s-detmi.html">С детьми</a></li><li><a href="blog.html">Статьи</a></li><li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="podbor.html" class="btn">Подобрать дом</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="podbor-box">
+            <h1>Подбор дома по параметрам</h1>
+            <p>Ответьте на 3 простых вопроса, мы покажем идеальный вариант для вашего отдыха.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('Учебная имитация: Вам идеально подходит дом «Берлога»!');">
+                <div class="form-group">
+                    <label>Сколько вас человек?</label>
+                    <select>
+                        <option>Вдвоем</option>
+                        <option>Компания до 6 человек</option>
+                        <option>Большая компания или 2 семьи</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Что для вас важнее всего?</label>
+                    <select>
+                        <option>Тишина и уединение</option>
+                        <option>Баня и чан на дровах</option>
+                        <option>Детская площадка</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Ваш бюджет на ночь?</label>
+                    <select>
+                        <option>До 7 000 ₽</option>
+                        <option>7 000 - 10 000 ₽</option>
+                        <option>Без ограничений</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 20px;">Показать результат</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div><div class="logo">Башкирский<br>очаг</div><p style="margin-top: 15px; font-size: 14px; color: #888;">Ближе к природе.<br>Недалеко от дома.</p></div>
+            <div><h4>ВЫБРАТЬ ОТДЫХ</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html">Подбор</a></li></ul></div>
+            <div><h4>СВЯЖИТЕСЬ С НАМИ</h4><p style="font-size: 20px; font-weight: bold; margin-bottom: 5px; font-family: 'Montserrat';">+7 (347) 000-00-00</p><p style="font-size: 14px;">baskochag@bk.ru</p></div>
+        </div>
+        <div class="container footer-bottom"><p>© 2026 «Башкирский очаг».</p></div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Контакты и бронирование — Башкирский очаг</title>
+<meta name="description" content="Свяжитесь с нами для бронирования загородного дома. Телефон, email, адрес и форма обратной связи для ваших вопросов.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <!-- (Шапка с active на Контакты) -->
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Башкирский<br>очаг</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html">Подбор</a></li><li><a href="banya.html">Баня</a></li><li><a href="s-detmi.html">С детьми</a></li><li><a href="blog.html">Статьи</a></li><li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="catalog.html" class="btn">Подобрать дом</a>
+        </div>
+    </header>
+<main class="container contacts-layout" style="margin-top: 60px; display: grid; gap: 40px;">
+        <div>
+            <h1 style="font-size: 48px; margin-bottom: 20px;">Контакты</h1>
+            <p style="margin-bottom: 30px;">Остались вопросы? Свяжитесь с нами или оставьте заявку на бронирование.</p>
+            
+            <h3 style="margin-bottom: 10px;">Телефон:</h3>
+            <p style="font-size: 24px; font-weight: bold; color: #B5651D; margin-bottom: 20px;">+7 (347) 000-00-00</p>
+            
+            <h3 style="margin-bottom: 10px;">Email:</h3>
+            <p style="margin-bottom: 20px;">baskochag@bk.ru</p>
+
+            <h3 style="margin-bottom: 10px;">Адрес:</h3>
+            <p>Республика Башкортостан, Туймазинский район, озеро Кандры-Куль.</p>
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=600&q=80" alt="Карта" style="margin-top: 20px; height: 250px; width: 100%; object-fit: cover;">
+        </div>
+
+        <div class="booking-form">
+            <h2 style="margin-bottom: 20px;">Оставить заявку</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="form-name">Ваше имя *</label>
+                    <input type="text" id="form-name" placeholder="Иван Иванович">
+                    <div class="form-error-text">Пожалуйста, заполните имя</div>
+                </div>
+                <div class="form-group">
+                    <label for="form-phone">Телефон *</label>
+                    <input type="tel" id="form-phone" placeholder="+7 (999) 123-45-67">
+                    <div class="form-error-text">Введите корректный номер телефона</div>
+                </div>
+                <div class="form-group">
+                    <label for="form-date">Дата заезда *</label>
+                    <input type="date" id="form-date">
+                    <div class="form-error-text">Выберите дату</div>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Отправить заявку</button>
+                <p class="demo-notice">Это учебная имитация. Данные никуда не отправляются.</p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <!-- (Скопируйте подвал с главной) -->
+        <div class="container footer-grid">
+            <div><div class="logo">Башкирский<br>очаг</div><p style="margin-top: 15px; font-size: 14px; color: #888;">Ближе к природе.<br>Недалеко от дома.</p></div>
+            <div><h4>ВЫБРАТЬ ОТДЫХ</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html">Подбор</a></li></ul></div>
+            <div><h4>СВЯЖИТЕСЬ С НАМИ</h4><p style="font-size: 20px; font-weight: bold; margin-bottom: 5px; font-family: 'Montserrat';">+7 (347) 000-00-00</p><p style="font-size: 14px;">baskochag@bk.ru</p></div>
+        </div>
+        <div class="container footer-bottom"><p>© 2026 «Башкирский очаг».</p></div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

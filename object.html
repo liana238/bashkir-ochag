@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подробнее о доме — Башкирский очаг</title>
+    <meta name="description" content="Фото, описание, удобства и стоимость аренды загородного дома на берегу озера Кандры-Куль. Рассчитайте стоимость и оставьте заявку.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Башкирский<br>очаг</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
+                    <li><a href="podbor.html">Подбор</a></li>
+                    <li><a href="banya.html">Баня</a></li>
+                    <li><a href="s-detmi.html">С детьми</a></li>
+                    <li><a href="blog.html">Статьи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="podbor.html" class="btn">Подобрать дом</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div style="margin-top: 40px;">
+            <h1 id="house-title" style="font-size: 48px; margin-bottom: 10px;">Загрузка...</h1>
+            <p id="house-info" style="font-size: 18px; color: #888;">Загрузка...</p>
+        </div>
+
+        <div class="object-hero">
+            <div class="object-main-img">
+                <img id="house-img-main" src="" alt="Главное фото">
+            </div>
+            <div class="object-thumbs">
+                <img src="images/object-interior-1.jpg" alt="Интерьер с елкой">
+                <img src="images/object-interior-2.jpg" alt="Интерьер с кроватями">
+                <img src="images/object-interior-3.jpg" alt="Интерьер с окном">
+            </div>
+        </div>
+
+        <div class="object-content">
+            <div>
+                <h2 style="margin-bottom: 15px;">Описание</h2>
+                <p id="house-desc" style="margin-bottom: 30px;">Загрузка описания...</p>
+                
+                <h2 style="margin: 30px 0 15px;">Удобства</h2>
+                <ul style="list-style: disc; padding-left: 20px;">
+                    <li>Своя русская баня</li>
+                    <li>Мангальная зона</li>
+                    <li>Wi-Fi</li>
+                    <li>Парковка</li>
+                </ul>
+            </div>
+
+            <div class="booking-form">
+                <h3 style="margin-bottom: 20px;">Рассчитать стоимость</h3>
+                <form id="booking-calc">
+                    <div class="form-group">
+                        <label>Количество ночей</label>
+                        <input type="number" id="calc-nights" value="1" min="1">
+                    </div>
+                    <div class="form-group">
+                        <label>Количество гостей</label>
+                        <input type="number" id="calc-guests" value="2" min="1" max="10">
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox"><input type="checkbox" id="calc-banya"> Добавить баню (2000 ₽/ночь)</label>
+                    </div>
+                    <div id="calc-error" style="color: red; font-size: 14px; display: none;"></div>
+                    
+                    <div style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 20px;">
+                        <p>Итого:</p>
+                        <div class="total-price" id="calc-total">0 ₽</div>
+                    </div>
+                </form>
+                <a href="contacts.html" class="btn" style="width: 100%; text-align: center; margin-top: 15px;">Оставить заявку</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div><div class="logo">Башкирский<br>очаг</div><p style="margin-top: 15px; font-size: 14px; color: #888;">Ближе к природе.<br>Недалеко от дома.</p></div>
+            <div><h4>ВЫБРАТЬ ОТДЫХ</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html">Подбор</a></li></ul></div>
+            <div><h4>СВЯЖИТЕСЬ С НАМИ</h4><p style="font-size: 20px; font-weight: bold; margin-bottom: 5px; font-family: 'Montserrat';">+7 (347) 000-00-00</p><p style="font-size: 14px;">baskochag@bk.ru</p></div>
+        </div>
+        <div class="container footer-bottom"><p>© 2026 «Башкирский очаг».</p></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог домов для отдыха — Башкирский очаг</title>
+    <meta name="description" content="Выберите и забронируйте дом с баней или чаном на озере Кандры-Куль. Удобные фильтры по цене и количеству гостей.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Башкирский<br>очаг</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
+                    <li><a href="podbor.html">Подбор</a></li>
+                    <li><a href="banya.html">Баня</a></li>
+                    <li><a href="s-detmi.html">С детьми</a></li>
+                    <li><a href="blog.html">Статьи</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="podbor.html" class="btn">Подобрать дом</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div style="margin: 40px 0;">
+            <h1 style="font-size: 48px; margin-bottom: 10px;">Каталог домов</h1>
+            <p style="font-size: 18px;">Выберите домик на берегу озера Кандры-Куль. Все варианты — на одной охраняемой территории.</p>
+        </div>
+
+        <div class="catalog-layout">
+            <aside class="sidebar">
+                <h3>Фильтры</h3>
+                <form id="catalog-filters">
+                    <div class="filter-group">
+                        <label>Цена за ночь: <span id="price-label">15000 ₽</span></label>
+                        <input type="range" id="price-range" min="5000" max="15000" step="500" value="15000">
+                    </div>
+                    <div class="filter-group">
+                        <label>Количество гостей</label>
+                        <select id="guests-select">
+                            <option value="all">Любое количество</option>
+                            <option value="2">До 2</option>
+                            <option value="4">До 4</option>
+                            <option value="6">До 6</option>
+                            <option value="10">До 10</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Удобства</label>
+                        <label class="checkbox"><input type="checkbox" id="filter-banya"> Баня</label>
+                        <label class="checkbox"><input type="checkbox"> Чан на дровах</label>
+                        <label class="checkbox"><input type="checkbox"> Wi-Fi</label>
+                    </div>
+                    <div id="error-message"></div>
+                </form>
+            </aside>
+
+            <div style="flex-grow: 1;">
+                <div class="cards-grid" id="catalog-grid" style="grid-template-columns: repeat(2, 1fr);">
+                    <div class="card catalog-card" data-price="6500" data-guests="4" data-banya="true">
+                        <div class="card-img"><img src="images/house-les.jpg" alt="Лесной"><span class="card-badge">У лесного озера</span></div>
+                        <div class="card-content">
+                            <div class="card-info">До 4 гостей • 150 км от Уфы</div>
+                            <h3 class="card-title">«Лесной»</h3>
+                            <p class="card-desc">Тишина соснового леса, своя баня и утренний кофе у воды.</p>
+                            <div class="card-bottom">
+                                <div class="card-price">от 6 500 ₽ <span>/ ночь</span></div>
+                                <a href="object.html?house=les" class="btn btn-outline">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card catalog-card" data-price="8000" data-guests="6" data-banya="false">
+                        <div class="card-img"><img src="images/house-berloga.jpg" alt="Берлога"><span class="card-badge">С чаном на дровах</span></div>
+                        <div class="card-content">
+                            <div class="card-info">До 6 гостей • 150 км от Уфы</div>
+                            <h3 class="card-title">«Берлога»</h3>
+                            <p class="card-desc">Идеальный выбор для дружной компании. Огромная терраса и горячий чан.</p>
+                            <div class="card-bottom">
+                                <div class="card-price">от 8 000 ₽ <span>/ ночь</span></div>
+                                <a href="object.html?house=berloga" class="btn btn-outline">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination-wrapper">
+                    <a href="catalog2.html" class="pagination-btn">→</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div><div class="logo">Башкирский<br>очаг</div><p style="margin-top: 15px; font-size: 14px; color: #888;">Ближе к природе.<br>Недалеко от дома.</p></div>
+            <div><h4>ВЫБРАТЬ ОТДЫХ</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="podbor.html">Подбор</a></li></ul></div>
+            <div><h4>СВЯЖИТЕСЬ С НАМИ</h4><p style="font-size: 20px; font-weight: bold; margin-bottom: 5px; font-family: 'Montserrat';">+7 (347) 000-00-00</p><p style="font-size: 14px;">baskochag@bk.ru</p></div>
+        </div>
+        <div class="container footer-bottom"><p>© 2026 «Башкирский очаг». Политика конфиденциальности.</p></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
