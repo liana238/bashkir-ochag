@@ -28,8 +28,7 @@ footer { background-color: #FFF8EE; padding: 60px 0 20px; border-top: 1px solid 
 .footer-bottom { text-align: center; font-size: 12px; color: #888; border-top: 1px solid #E0D8C8; padding-top: 20px; }
 
 /* Главная */
-.hero { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('images/main-hero.jpg') center/cover; height: 600px; display: flex; align-items: center; color: white; }
-.hero h1 { font-size: 56px; margin-bottom: 20px; max-width: 600px; }
+.hero { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../images/main-hero.jpg') center/cover; height: 600px; display: flex; align-items: center; color: white; }
 .hero p { font-size: 20px; margin-bottom: 30px; max-width: 500px; }
 .section-title { font-size: 36px; margin: 60px 0 30px; text-align: center; }
 
